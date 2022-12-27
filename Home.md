@@ -11,3 +11,9 @@ If the variable has more geopotential heights
 ![image](https://user-images.githubusercontent.com/64424891/209714657-d54e0f1a-f6d0-4f16-9f4b-ac4998fe713c.png)
 every folder contains a grib file with the datasets of all 3 hour steps in specific geopotential height.
 
+After splitting process the file is stored in input_db directory, inside sub-directory of date and run.
+
+When all grib files are processed and stored in input_db, the watchdog.sh bash file starts merging splited files.
+watchdog waits until finds in input_db - date - run subfolder the expected number of files that we have configured in global_variables.cfg file (number of files we get from ECMWF run) and checks if date run is written in processes.log. 
+
+
