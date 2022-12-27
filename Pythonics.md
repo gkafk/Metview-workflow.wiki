@@ -18,4 +18,22 @@ By **Choose Product** button
 calls metview plot interface with default configuration to show the product.
 For showing the same product with different configuration (map, contour etc) push button **Products**.
 
- 
+**Cross Section** part 
+
+![image](https://user-images.githubusercontent.com/64424891/209722752-205e81e2-fb4d-42c2-b45b-1696cb0895e8.png)
+
+creates the cross section map between two selected airports or by typing 2 point coordinates split with comma in Line coordinates box.
+![image](https://user-images.githubusercontent.com/64424891/209723084-d58c1d8b-caa1-4cef-80af-f7f8810a88e8.png)
+
+**Metgram** part
+
+![image](https://user-images.githubusercontent.com/64424891/209723368-9dfe02a0-ff4b-4a3b-b72c-71a67667c5f0.png)
+
+creates the meteogram of the selected airport or typed coordinates in box for selected number of days.
+
+![image](https://user-images.githubusercontent.com/64424891/209723498-2512a4f2-7323-4885-b27c-c59b0ef54d9c.png)
+
+
+
+
+
