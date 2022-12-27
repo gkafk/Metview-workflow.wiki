@@ -1,0 +1,12 @@
+Welcome to the Metview-workflow wiki!
+
+split_gribs.sh
+Reads grib file's data and splits grib files according model run and date. Creates date folder and inside it creates the folder of the run name (0000 or 1200).
+Inside RUN folder are created the directories containing grib files 
+![image](https://user-images.githubusercontent.com/64424891/209714254-1a97da9c-142c-474f-b4e6-c39d50a85381.png)
+named according to grib variable names.
+![image](https://user-images.githubusercontent.com/64424891/209714537-54e768b8-e388-4021-9134-48f50e9d15c1.png)
+If the variable has more geopotential heights
+![image](https://user-images.githubusercontent.com/64424891/209714657-d54e0f1a-f6d0-4f16-9f4b-ac4998fe713c.png)
+every folder contains a grib file with the datasets of all 3 hour steps in specific geopotential height.
+
