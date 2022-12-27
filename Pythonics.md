@@ -29,7 +29,7 @@ For showing the same product with different configuration (map, contour etc) pus
 creates the cross section map between two selected airports or by typing 2 point coordinates split with comma in Line coordinates box.
 ![image](https://user-images.githubusercontent.com/64424891/209723084-d58c1d8b-caa1-4cef-80af-f7f8810a88e8.png)
 
-**Metgram** part
+**Meteograms** part
 
 ![image](https://user-images.githubusercontent.com/64424891/209723368-9dfe02a0-ff4b-4a3b-b72c-71a67667c5f0.png)
 
