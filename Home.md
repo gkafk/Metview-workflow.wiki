@@ -1,7 +1,8 @@
 Welcome to the Metview-workflow wiki!
 
-split_gribs.sh
-Reads grib file's data and splits grib files according model run and date. Creates date folder and inside it creates the folder of the run name (0000 or 1200).
+ECMWF is the directory that accepts grib files from (ECMWF) European Centre for Medium-Range Weather Forecasts. These files are first processed by split_gribs.sh bash file. It reads grib file's data and splits grib files according model run and date. Creates date folder and inside it creates the folder of the run name (0000 or 1200).
+![image](https://user-images.githubusercontent.com/64424891/209717843-a173a3e5-9bc6-422d-94ab-c663f16e39c7.png)
+
 Inside RUN folder are created the directories containing grib files 
 ![image](https://user-images.githubusercontent.com/64424891/209714254-1a97da9c-142c-474f-b4e6-c39d50a85381.png)
 named according to grib variable names.
