@@ -37,4 +37,4 @@ creates the meteogram of the selected airport or typed coordinates in box for se
 
 ![image](https://user-images.githubusercontent.com/64424891/209723498-2512a4f2-7323-4885-b27c-c59b0ef54d9c.png)
 
-[route_weather.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/route_weather.py) script creates the cross sections between 2 airports for steps specified.
+[route_weather.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/route_weather.py) script creates the cross section images between 2 airports for steps specified.
