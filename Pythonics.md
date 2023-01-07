@@ -10,7 +10,7 @@ Pythonics is the directory where python scripts are stored.
 
 [products.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/products.py) is the file where product functions and configuration and object dictionaries are created to be used by panel.py and plot_images.py scripts.
 
-[plot_images.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/plot_images.py) is the script that creates forecasting map images in the folder **images**.
+[plot_images.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/plot_images.py) is the script that creates forecasting map images in the folder **images**. It is fired from crontab jobs, according to daily downloaded ECMWF RUNS.
 
 [panel.py](https://github.com/gkafk/Metview-workflow/blob/main/Pythonics/panel.py) opens graphical panel for viewing products.
 ![panel image](https://github.com/gkafk/Metview-workflow/blob/main/panel.png)
